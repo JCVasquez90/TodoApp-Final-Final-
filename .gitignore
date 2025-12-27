@@ -1,0 +1,29 @@
+# Dependencias
+node_modules/
+backend/node_modules/
+
+# Variables de entorno
+.env
+.env.local
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Backend
+uploads/*           # No subir imágenes subidas
+!uploads/.gitkeep   # Pero mantén la carpeta
+
+# OS
+*.swp
+*.swo
+EOF
